@@ -13,6 +13,8 @@ use App\Http\Controllers\UraianController;
 use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
+//saya mencoba git
+
 Route::get('/', function () {
     return view('welcome');
 });
