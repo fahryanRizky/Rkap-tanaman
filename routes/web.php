@@ -45,3 +45,5 @@ Route::get('/satuan',[SatuanController::class, 'tampil']);
 Route::get('/settingan',[SettinganController::class,'tampil']);
 Route::post('settingan', [SettinganController::class, 'ubah']);
 Route::delete('/settingan/{id}',[SettinganController::class,'hapus']);
+
+route::get('/git',[SettinganController::class, 'git']);

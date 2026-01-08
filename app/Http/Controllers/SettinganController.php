@@ -53,4 +53,8 @@ class SettinganController extends Controller
         return redirect('settingan');
     }
 
+    public function git(){
+        return view('/git');
+    }
+
 }
