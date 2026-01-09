@@ -14,6 +14,7 @@ use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
 //saya mencoba git
+//konflik demo ke 2
 
 Route::get('/', function () {
     return view('welcome');
