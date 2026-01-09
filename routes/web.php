@@ -50,3 +50,6 @@ Route::post('settingan', [SettinganController::class, 'ubah']);
 Route::delete('/settingan/{id}',[SettinganController::class,'hapus']);
 
 route::get('/git',[SettinganController::class, 'git']);
+
+
+//ini adalah coba1
