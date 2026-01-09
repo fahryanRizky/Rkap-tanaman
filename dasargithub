@@ -1,0 +1,7 @@
+tahapan penggunaan
+
+git init
+git status
+git add nama_path
+git commit -m "pesan"
+git push

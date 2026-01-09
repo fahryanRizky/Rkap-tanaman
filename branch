@@ -1,0 +1,18 @@
+masuk ke branch pastikan main terlebih dahulu baru buat branchnya, langkah" penggunaan. branch digunakan untuk membuat fitur baru(sebelum di push ke github lakukan uji coba ke branch baru kirim ke github)
+
+git status
+git pull
+git checkout -b feature/nama_branch
+git branch
+ngoding apa saja
+git status
+git add path_yang_bersangkutan
+git commit -m "pesan"
+git push -u origin feature/nama_branch
+git checkout main
+git branch
+git pull
+git merge feature/nama_branch
+git branch -d feature/nama_branch
+git branch
+git status
