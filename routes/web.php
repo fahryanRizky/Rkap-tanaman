@@ -15,6 +15,8 @@ use Illuminate\Support\Facades\Route;
 
 //saya mencoba git
 
+//konflik demo pertama
+
 Route::get('/', function () {
     return view('welcome');
 });
